@@ -10,9 +10,10 @@ Ga naar de link waar het scherm op gehost staat. Ga naar "go to screen"
 Om scherm zo goed mogelijk te benutten kan je een commando gebruiken om zo min mogelijk knoppen van de browser weer te geven.
 
 Chrome:
-chrome --app="http://{screen url}"
+`chrome --app="http://{screen url}"`
+
 Edge:
-msedge --app="http://{screen url}"
+`msedge --app="http://{screen url}"`
 
 # Remote 
 

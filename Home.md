@@ -1,6 +1,6 @@
 # handleiding 
 
-# scherm
+# scherm (screen)
 ![Screenshot_18-3-2025_92254_scherm azckamp nl (Medium)](https://github.com/user-attachments/assets/a95a8adb-5ab7-4562-bf64-cc7f61aa22ba)
 
 Het scherm is ingericht voor zwembad (aquarijn) of een bad met 10 banen en een scherm in/om de zwemzaal
